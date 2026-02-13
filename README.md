@@ -2,7 +2,7 @@
 
 ## Project Description
 This project is based on Machine Learning to predict share market stock prices.
-It uses historical stock data and applies ML algorithms to forecast future prices.
+It uses historical stock data and applies ML algorithms to forecast future(Closing) prices.
 
 The main objective of this project is to understand market trends and help users
 make better investment decisions.
@@ -32,6 +32,7 @@ make better investment decisions.
 - Dataset → import yfinance and downloade dataset
 - README.md → Project Information
 
+---
 
 ## Working Process
 1. Collect stock market dataset
@@ -44,6 +45,6 @@ make better investment decisions.
 ---
 
 ## Machine Learning Model
-- Linear Regression / (Mention your model if different)
+- Algorithm Used: Random Forest Regressor (Ensemble Machine Learning Algorithm)
 - Train-Test Split
 - Accuracy Evaluation
